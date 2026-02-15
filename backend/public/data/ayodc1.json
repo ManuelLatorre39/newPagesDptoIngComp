@@ -1,0 +1,178 @@
+{
+  "id": "ayodc1",
+  "tema": "violet",
+  "titulo": "Arquitectura y Organización de Computadoras I",
+  "universidad": "Universidad Nacional del Comahue",
+  "facultad": "Facultad de Informática",
+  "imagen": "/files/images/riscv1.jpg",
+  "frase": "Del transistor al programa",
+  "cita": "\"La simplicidad es la máxima sofisticación.\" — Leonardo da Vinci",
+  "telegram": "https://t.me/+ejemplo_ayodc1",
+  "docentes": [
+    {
+      "nombre": "Prof. Titular",
+      "email": "titular_arq@fi.uncoma.edu.ar",
+      "cargo": "Profesor Titular"
+    },
+    {
+      "nombre": "Prof. Adjunto",
+      "email": "adjunto_arq@fi.uncoma.edu.ar",
+      "cargo": "Jefe de Trabajos Prácticos"
+    }
+  ],
+  "novedades": [
+    {
+      "fecha": "2026-03-01",
+      "texto": "Bienvenidos al cursado 2026 de AyOdC I.",
+      "links": []
+    },
+    {
+      "fecha": "2026-03-10",
+      "texto": "Se publicó el TP0 de repaso.",
+      "links": [
+        {
+          "nombre": "TP0 (PDF)",
+          "url": "/files/ayodc1/tp0.pdf"
+        }
+      ]
+    }
+  ],
+  "horarios": "Teoría: Martes 10:00 - 12:00 (Aula 3)\nPráctica: Jueves 10:00 - 13:00 (Lab 2)",
+  "infoExtra": "Consultas: Viernes 10:00 - 12:00",
+  "parciales": {
+    "fechas": [
+      {
+        "nombre": "Primer Parcial",
+        "fecha": "2026-05-12"
+      },
+      {
+        "nombre": "Segundo Parcial",
+        "fecha": "2026-06-30"
+      },
+      {
+        "nombre": "Recuperatorio",
+        "fecha": "2026-07-07"
+      },
+      {
+        "nombre": "Segundo parcial",
+        "fecha": "2026-12-01"
+      }
+    ],
+    "calificaciones": []
+  },
+  "unidades": [
+    {
+      "numero": 1,
+      "titulo": "Representación de datos",
+      "temas": [
+        "Sistemas de numeración",
+        "Representación en punto fijo",
+        "Representación en punto flotante (IEEE 754)",
+        "Códigos de caracteres"
+      ],
+      "materiales": [
+        {
+          "nombre": "Clase 1 - Representación de datos",
+          "tipo": "pdf",
+          "url": "/files/ayodc1/clase01-representacion.pdf"
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "titulo": "Álgebra de Boole y Circuitos Lógicos",
+      "temas": [
+        "Álgebra de Boole",
+        "Compuertas lógicas",
+        "Circuitos combinacionales",
+        "Mapas de Karnaugh"
+      ],
+      "materiales": []
+    },
+    {
+      "numero": 3,
+      "titulo": "Circuitos Secuenciales",
+      "temas": [
+        "Flip-flops",
+        "Registros",
+        "Contadores",
+        "Máquinas de estados"
+      ],
+      "materiales": []
+    },
+    {
+      "numero": 4,
+      "titulo": "Arquitectura RISC-V",
+      "temas": [
+        "Introducción a RISC-V",
+        "Conjunto de instrucciones RV32I",
+        "Modos de direccionamiento",
+        "Programación en ensamblador"
+      ],
+      "materiales": [
+        {
+          "nombre": "Video: Intro RISC-V",
+          "tipo": "video",
+          "url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+          "videoType": "youtube"
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "titulo": "El procesador: Datapath y Control",
+      "temas": [
+        "Datapath monociclo",
+        "Unidad de control",
+        "Pipeline",
+        "Hazards y forwarding"
+      ],
+      "materiales": []
+    }
+  ],
+  "trabajosPracticos": [
+    {
+      "nombre": "TP0 - Repaso de sistemas de numeración",
+      "materiales": [
+        {
+          "nombre": "Enunciado (PDF)",
+          "url": "/files/ayodc1/tp0.pdf",
+          "tipo": "pdf"
+        }
+      ]
+    },
+    {
+      "nombre": "TP1 - Álgebra de Boole",
+      "materiales": []
+    },
+    {
+      "nombre": "TP2 - Circuitos combinacionales",
+      "materiales": []
+    },
+    {
+      "nombre": "TP3 - RISC-V Ensamblador",
+      "materiales": []
+    },
+    {
+      "nombre": "TP4 - Programación en ensamblador II",
+      "materiales": []
+    }
+  ],
+  "laboratorio": {
+    "titulo": "Laboratorio RISC-V",
+    "descripcion": "Prácticas con simulador RISC-V (RARS).",
+    "materiales": []
+  },
+  "bibliografia": [
+    {
+      "titulo": "Computer Organization and Design RISC-V Edition",
+      "autor": "David A. Patterson, John L. Hennessy",
+      "url": ""
+    },
+    {
+      "titulo": "Digital Design and Computer Architecture: RISC-V Edition",
+      "autor": "Sarah Harris, David Harris",
+      "url": ""
+    }
+  ]
+}

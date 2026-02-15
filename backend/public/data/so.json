@@ -1,0 +1,185 @@
+{
+  "id": "so",
+  "tema": "blue",
+  "titulo": "Sistemas Operativos I",
+  "universidad": "Universidad Nacional del Comahue",
+  "facultad": "Facultad de Informática",
+  "imagen": "",
+  "frase": "$ cat comp.os.minix_usenet.txt\n\n\"LINUX is obsolete\"\n     Andrew S. Tanenbaum \n\n$ _",
+  "cita": "I hear and I forget, I see and I remember, I do and I understand.",
+  "telegram": "https://t.me/+ejemplo_so",
+  "docentes": [
+    {
+      "nombre": "Prof. Titular",
+      "email": "titular@fi.uncoma.edu.ar",
+      "cargo": "Profesor Titular"
+    },
+    {
+      "nombre": "Prof. Adjunto",
+      "email": "adjunto@fi.uncoma.edu.ar",
+      "cargo": "Jefe de Trabajos Prácticos"
+    }
+  ],
+  "novedades": [
+    {
+      "fecha": "2026-03-01",
+      "texto": "Bienvenidos al cursado 2026 de Sistemas Operativos I.",
+      "links": []
+    },
+    {
+      "fecha": "2026-03-05",
+      "texto": "Se publicó el TP0 - Entorno de desarrollo.",
+      "links": [
+        {
+          "nombre": "TP0 (PDF)",
+          "url": "/files/so/tp0.pdf"
+        }
+      ]
+    }
+  ],
+  "horarios": "Teoría: Lunes 14:00 - 16:00 (Aula 6)\nPráctica: Miércoles 14:00 - 17:00 (Lab 3)",
+  "infoExtra": "Consultas: Miércoles 10:00 - 12:00",
+  "parciales": {
+    "fechas": [
+      {
+        "nombre": "Primer Parcial",
+        "fecha": "2026-05-10"
+      },
+      {
+        "nombre": "Segundo Parcial",
+        "fecha": "2026-06-28"
+      },
+      {
+        "nombre": "Recuperatorio",
+        "fecha": "2026-07-05"
+      }
+    ],
+    "calificaciones": []
+  },
+  "unidades": [
+    {
+      "numero": 1,
+      "titulo": "Introducción a los Sistemas Operativos",
+      "temas": [
+        "¿Qué es un SO?",
+        "Historia de los SO",
+        "Tipos de SO",
+        "Llamadas al sistema"
+      ],
+      "materiales": [
+        {
+          "nombre": "Clase 1 - Introducción",
+          "tipo": "pdf",
+          "url": "/files/so/clase01-intro.pdf"
+        },
+        {
+          "nombre": "Video: Historia de los SO",
+          "tipo": "video",
+          "url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+          "videoType": "youtube"
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "titulo": "Procesos e Hilos",
+      "temas": [
+        "Concepto de proceso",
+        "Estados de un proceso",
+        "Hilos (threads)",
+        "Comunicación entre procesos (IPC)"
+      ],
+      "materiales": [
+        {
+          "nombre": "Clase 2 - Procesos",
+          "tipo": "pdf",
+          "url": "/files/so/clase02-procesos.pdf"
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "titulo": "Planificación del Procesador",
+      "temas": [
+        "Algoritmos de planificación",
+        "FCFS, SJF, Round Robin",
+        "Planificación multinivel",
+        "Planificación en tiempo real"
+      ],
+      "materiales": []
+    },
+    {
+      "numero": 4,
+      "titulo": "Gestión de Memoria",
+      "temas": [
+        "Memoria virtual",
+        "Paginación",
+        "Segmentación",
+        "Algoritmos de reemplazo de páginas"
+      ],
+      "materiales": []
+    },
+    {
+      "numero": 5,
+      "titulo": "Sistemas de Archivos y E/S",
+      "temas": [
+        "Implementación de sistemas de archivos",
+        "Gestión de disco",
+        "Entrada/Salida"
+      ],
+      "materiales": []
+    }
+  ],
+  "trabajosPracticos": [
+    {
+      "nombre": "TP0 - Entorno de desarrollo",
+      "materiales": [
+        {
+          "nombre": "Enunciado (PDF)",
+          "url": "/files/so/tp0.pdf",
+          "tipo": "pdf"
+        }
+      ]
+    },
+    {
+      "nombre": "TP1 - Llamadas al sistema",
+      "materiales": [
+        {
+          "nombre": "Enunciado (PDF)",
+          "url": "/files/so/tp1.pdf",
+          "tipo": "pdf"
+        }
+      ]
+    },
+    {
+      "nombre": "TP2 - Procesos",
+      "materiales": []
+    },
+    {
+      "nombre": "TP3 - Planificación",
+      "materiales": []
+    }
+  ],
+  "laboratorio": {
+    "titulo": "Laboratorio Xinu",
+    "descripcion": "Trabajo práctico con el sistema operativo educativo Xinu.",
+    "materiales": []
+  },
+  "bibliografia": [
+    {
+      "titulo": "Sistemas Operativos Modernos",
+      "autor": "Andrew S. Tanenbaum",
+      "url": ""
+    },
+    {
+      "titulo": "Operating System Concepts",
+      "autor": "Silberschatz, Galvin, Gagne",
+      "url": ""
+    },
+    {
+      "titulo": "Operating Systems: Three Easy Pieces",
+      "autor": "Remzi & Andrea Arpaci-Dusseau",
+      "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/"
+    }
+  ]
+}
