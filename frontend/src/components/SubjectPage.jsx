@@ -5,6 +5,7 @@ import { useTheme } from '@/context/ThemeContext'
 import { saveSubject } from '@/services/api'
 import { COLOR_THEMES, getThemeVars } from '@/lib/colorThemes'
 import { toast } from 'sonner'
+import { arrayMove } from '@dnd-kit/sortable'
 import { ArrowLeft, Save, LogIn, LogOut, Sun, Moon, Palette } from 'lucide-react'
 import { useState, useMemo } from 'react'
 import { Button } from '@/components/ui/button'
@@ -273,6 +274,39 @@ export default function SubjectPage() {
               return { ...prev, unidades }
             })
           }}
+          onToggleUnitVisibility={(i) => {
+            modify((prev) => {
+              const unidades = [...prev.unidades]
+              unidades[i] = { ...unidades[i], visible: unidades[i].visible === false ? true : false }
+              return { ...prev, unidades }
+            })
+          }}
+          onToggleMaterialVisibility={(unitIdx, matIdx) => {
+            modify((prev) => {
+              const unidades = [...prev.unidades]
+              const unit = { ...unidades[unitIdx] }
+              const materiales = [...(unit.materiales || [])]
+              materiales[matIdx] = { ...materiales[matIdx], visible: materiales[matIdx].visible === false ? true : false }
+              unit.materiales = materiales
+              unidades[unitIdx] = unit
+              return { ...prev, unidades }
+            })
+          }}
+          onReorderUnits={(oldIdx, newIdx) => {
+            modify((prev) => ({
+              ...prev,
+              unidades: arrayMove(prev.unidades, oldIdx, newIdx),
+            }))
+          }}
+          onReorderMaterials={(unitIdx, oldIdx, newIdx) => {
+            modify((prev) => {
+              const unidades = [...prev.unidades]
+              const unit = { ...unidades[unitIdx] }
+              unit.materiales = arrayMove([...(unit.materiales || [])], oldIdx, newIdx)
+              unidades[unitIdx] = unit
+              return { ...prev, unidades }
+            })
+          }}
           onPlayVideo={openVideo}
         />
 
@@ -287,6 +321,39 @@ export default function SubjectPage() {
               trabajosPracticos: prev.trabajosPracticos.filter((_, idx) => idx !== i),
             }))
           }}
+          onToggleTPVisibility={(i) => {
+            modify((prev) => {
+              const tps = [...prev.trabajosPracticos]
+              tps[i] = { ...tps[i], visible: tps[i].visible === false ? true : false }
+              return { ...prev, trabajosPracticos: tps }
+            })
+          }}
+          onToggleTPMaterialVisibility={(tpIdx, matIdx) => {
+            modify((prev) => {
+              const tps = [...prev.trabajosPracticos]
+              const tp = { ...tps[tpIdx] }
+              const materiales = [...(tp.materiales || [])]
+              materiales[matIdx] = { ...materiales[matIdx], visible: materiales[matIdx].visible === false ? true : false }
+              tp.materiales = materiales
+              tps[tpIdx] = tp
+              return { ...prev, trabajosPracticos: tps }
+            })
+          }}
+          onReorderTPs={(oldIdx, newIdx) => {
+            modify((prev) => ({
+              ...prev,
+              trabajosPracticos: arrayMove(prev.trabajosPracticos, oldIdx, newIdx),
+            }))
+          }}
+          onReorderTPMaterials={(tpIdx, oldIdx, newIdx) => {
+            modify((prev) => {
+              const tps = [...prev.trabajosPracticos]
+              const tp = { ...tps[tpIdx] }
+              tp.materiales = arrayMove([...(tp.materiales || [])], oldIdx, newIdx)
+              tps[tpIdx] = tp
+              return { ...prev, trabajosPracticos: tps }
+            })
+          }}
         />
 
         <Bibliografia
@@ -298,6 +365,19 @@ export default function SubjectPage() {
             modify((prev) => ({
               ...prev,
               bibliografia: prev.bibliografia.filter((_, idx) => idx !== i),
+            }))
+          }}
+          onToggleBibVisibility={(i) => {
+            modify((prev) => {
+              const bib = [...prev.bibliografia]
+              bib[i] = { ...bib[i], visible: bib[i].visible === false ? true : false }
+              return { ...prev, bibliografia: bib }
+            })
+          }}
+          onReorderBib={(oldIdx, newIdx) => {
+            modify((prev) => ({
+              ...prev,
+              bibliografia: arrayMove(prev.bibliografia, oldIdx, newIdx),
             }))
           }}
         />

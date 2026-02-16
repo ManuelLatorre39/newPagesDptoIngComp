@@ -70,15 +70,18 @@
         {
           "nombre": "Clase 1 - Introducción",
           "tipo": "pdf",
-          "url": "/files/so/clase01-intro.pdf"
+          "url": "/files/so/clase01-intro.pdf",
+          "visible": false
         },
         {
           "nombre": "Video: Historia de los SO",
           "tipo": "video",
           "url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
-          "videoType": "youtube"
+          "videoType": "youtube",
+          "visible": true
         }
-      ]
+      ],
+      "visible": true
     },
     {
       "numero": 2,
